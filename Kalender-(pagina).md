@@ -1,4 +1,4 @@
-# De 'Nieuw' pagina
+# De 'Kalender' pagina
 Nu zit er nog niets in de 'kalender' pagina.
 
 ## Wat te verwachten
