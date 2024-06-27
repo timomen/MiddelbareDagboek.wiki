@@ -12,4 +12,4 @@ Het 'personen' onderdeel is om te bepalen met wie je contact heb gehad, bijvoorb
 Deze knop is onderaan, boven de navigatie te vinden, het slaat je ingevulde informatie op (bekijk '[Functionaliteit](#functionaliteit)' voor meer informatie.) en zal je terugsturen naar de Homepagina.
 
 ## Functionaliteit
-Tot nu toe is alleen design geimplementeerd, alles wat functioneel is is te bekijken in [main.js](https://github.com/timomen/MiddelbareDagboek/blob/main/main.js). nu zit er alleen code in om van pagina te veranderen via de navigation.
+Tot nu toe is alleen design geimplementeerd, alles wat functioneel is is te bekijken in [main.js](https://github.com/timomen/MiddelbareDagboek/blob/main/main.js).
